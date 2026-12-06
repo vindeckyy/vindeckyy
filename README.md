@@ -1,4 +1,4 @@
-# Hayden Burbank
+# Hayden B
 
 Software engineer. I build systems software, mostly in Rust, C++, and Python.
 
