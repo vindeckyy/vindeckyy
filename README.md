@@ -1,6 +1,6 @@
 # Hayden Burbank
 
-Software engineer at Mozilla. I build systems software, mostly in Rust, C++, and Python.
+Software engineer. I build systems software, mostly in Rust, C++, and Python.
 
 ## What I work with
 
